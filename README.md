@@ -9,16 +9,57 @@ DJI Osmo and Sony cameras, monitored and controlled from your Android device.
 
 ---
 
+
 ## Why RigView?
 
-**Intuitive Usability**
-A clean, intuitive interface designed for effortless camera control.
+RigView is designed to make camera monitoring and control faster, easier, and more intuitive.
 
-**Fast Connection & Switching**
-Connect to your camera quickly and switch between supported cameras with ease.
+### 01. Intuitive Connection & Control
 
-**Broad Camera Compatibility**
-One app for multiple camera brands, with support for DJI Osmo and Sony cameras.
+Connect to your camera with a simple, straightforward workflow.
+Switch between supported cameras easily, with a smooth and responsive interface designed for real-world shooting.
+
+### 02. Professional Monitoring Tools
+
+Go beyond basic live view with professional monitoring features.
+
+- Zebra with adjustable exposure levels
+- Histogram
+- ARRI-style False Color
+- Exposure Range monitoring
+- Focus Peaking
+- ETTR-oriented exposure assistance
+- Custom LUT preview with Log monitoring support
+
+### 03. Advanced Camera Control
+
+Turn your Android device into an extended control interface for your camera.
+
+- Remote video recording and photography
+- ISO, shutter speed, shutter angle and white balance
+- Exposure and shooting settings
+- Gimbal and zoom controls (supported cameras)
+- Customizable interface and button layouts
+
+### 04. Broad Camera Compatibility
+
+One app for multiple camera systems.
+
+- DJI Osmo cameras
+- Sony cameras via Wi-Fi
+
+More camera models and manufacturers may be supported in the future.
+
+### 05. Designed for Real-World Shooting
+
+RigView helps overcome the limitations of small camera displays and limited physical controls.
+
+Whether you're filming travel videos, working on a professional camera rig, or shooting on the go, RigView gives you a more flexible monitoring and control experience.
+
+---
+
+**See More. Control Better.**
+
 
 ## Key Features
 
