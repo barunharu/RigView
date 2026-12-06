@@ -82,7 +82,7 @@ Whether you're filming travel videos, working on a professional camera rig, or s
 Get the latest APK from **[Releases](https://github.com/barunharu/RigView/releases/latest)** and open it on your phone to install
 (allow "install unknown apps" for your browser or file app when Android asks).
 
-- Android 8.0 or later (Sony cameras need Android 10 or later)
+- Android 8.0 or later (Sony cameras too, from 2.1.3)
 - Updating: install the new APK over the old one; your settings stay
 - How to use: see `UserGuide.txt` (English) or `UserGuide_KR.txt` (한국어) attached to each release
 
