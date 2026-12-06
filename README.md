@@ -32,6 +32,7 @@ Go beyond basic live view with professional monitoring features.
 - Focus Peaking
 - Exposure Range display (marks where the picture is too dark or too bright)
 - Custom LUT preview with Log monitoring support
+- Frame overlay: a captured frame or your own image over the live view, to match a shot
 
 ### 03. Advanced Camera Control
 
@@ -129,6 +130,7 @@ RigView는 카메라 모니터링과 조작을 더 빠르고, 쉽고, 직관적�
 - 노출 범위 표시 (화면에서 너무 어둡거나 너무 밝은 곳을 표시)
 - 포커스 피킹
 - Log 모니터링을 지원하는 사용자 LUT 미리보기
+- 프레임 오버레이: 캡처한 화면이나 내 이미지를 라이브 화면 위에 겹쳐 구도 맞추기
 
 #### 03. 카메라 조작
 
