@@ -92,6 +92,8 @@ Get the latest APK from **[Releases](https://github.com/barunharu/RigView/releas
 
 All features are free. Optional donations help support development.
 
+Support: **[Ko-fi](https://ko-fi.com/rigview)** (international) · **[Littly](https://litt.ly/barunharu)** (Korea)
+
 ---
 
 *An independent project by Barunharu. Not affiliated with, endorsed by or sponsored by DJI or Sony.
@@ -181,6 +183,8 @@ RigView는 작은 카메라 화면과 부족한 버튼의 한계를 덜어 줍�
 ### 무료
 
 모든 기능은 무료입니다. 후원은 선택이며 개발에 도움이 됩니다.
+
+후원: **[리틀리](https://litt.ly/barunharu)** (국내) · **[Ko-fi](https://ko-fi.com/rigview)** (해외)
 
 ---
 
