@@ -25,10 +25,10 @@ Go beyond basic live view with professional monitoring features.
 
 - Zebra with adjustable exposure levels
 - Histogram
-- ARRI-style False Color
+- False Color with cinema-style exposure zones
 - Exposure Range monitoring
 - Focus Peaking
-- ETTR-oriented exposure assistance
+- Exposure Range display (marks where the picture is too dark or too bright)
 - Custom LUT preview with Log monitoring support
 
 ### 03. Advanced Camera Control
@@ -46,7 +46,7 @@ Turn your Android device into an extended control interface for your camera.
 One app for multiple camera systems.
 
 - DJI Osmo cameras
-- Sony cameras via Wi-Fi
+- Sony cameras via Wi-Fi (tested on the ZV-E10M2; other models are experimental)
 
 More camera models and manufacturers may be supported in the future.
 
@@ -66,7 +66,8 @@ Whether you're filming travel videos, working on a professional camera rig, or s
 - **Live View** – Real-time wireless monitoring
 - **Remote Control** – Recording and photography
 - **Monitoring Tools** – Zebra, histogram, false color
-- **Focus Tools** – Focus peaking and LUT preview
+- **Focus Tools** – Focus peaking and tap-to-focus
+- **LUT Preview** – Your own .cube LUTs, with Log monitoring
 - **Exposure Control** – ISO, shutter, white balance
 
 ## Supported Cameras
@@ -74,7 +75,16 @@ Whether you're filming travel videos, working on a professional camera rig, or s
 - DJI Osmo Pocket 4P
 - DJI Osmo Action 6 / Action 5 Pro
 - DJI Osmo Nano
-- Sony ZV-E10M2
+- Sony ZV-E10M2 (other Sony models with PC remote: experimental)
+
+## Download
+
+Get the latest APK from **[Releases](https://github.com/barunharu/RigView/releases/latest)** and open it on your phone to install
+(allow "install unknown apps" for your browser or file app when Android asks).
+
+- Android 8.0 or later (Sony cameras need Android 10 or later)
+- Updating: install the new APK over the old one; your settings stay
+- How to use: see `UserGuide.txt` (English) or `UserGuide_KR.txt` (한국어) attached to each release
 
 ## Free to Use
 
@@ -82,4 +92,6 @@ All features are free. Optional donations help support development.
 
 ---
 
-*An independent project by Barunharu. Not affiliated with DJI or Sony.*
+*An independent project by Barunharu. Not affiliated with, endorsed by or sponsored by DJI or Sony.
+DJI and Osmo are trademarks of SZ DJI Technology Co., Ltd.; Sony is a trademark of Sony Group Corporation.
+They are used only to say which cameras the app works with. Open-source notices are attached to each release.*
