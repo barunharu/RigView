@@ -46,7 +46,7 @@ Turn your Android device into an extended control interface for your camera.
 One app for multiple camera systems.
 
 - DJI Osmo cameras
-- Sony cameras via Wi-Fi (tested on the ZV-E10M2; other models are experimental)
+- Sony cameras via Wi-Fi or USB cable (tested on the ZV-E10M2; other models are experimental)
 
 More camera models and manufacturers may be supported in the future.
 
@@ -63,7 +63,7 @@ Whether you're filming travel videos, working on a professional camera rig, or s
 
 ## Key Features
 
-- **Live View** – Real-time wireless monitoring
+- **Live View** – Real-time wireless monitoring, or over a USB cable for Sony cameras
 - **Remote Control** – Recording and photography
 - **Monitoring Tools** – Zebra, histogram, false color
 - **Focus Tools** – Focus peaking and tap-to-focus
@@ -75,7 +75,7 @@ Whether you're filming travel videos, working on a professional camera rig, or s
 - DJI Osmo Pocket 4P
 - DJI Osmo Action 6 / Action 5 Pro
 - DJI Osmo Nano
-- Sony ZV-E10M2 (other Sony models with PC remote: experimental)
+- Sony ZV-E10M2, via Wi-Fi or USB from 2.1.5 (other Sony models with PC remote: experimental)
 
 ## Download
 
