@@ -68,7 +68,7 @@ Whether you're filming travel videos, working on a professional camera rig, or s
 - **Live View** – Real-time wireless monitoring, or over a USB cable for Sony cameras
 - **Remote Control** – Recording and photography
 - **Monitoring Tools** – Zebra, histogram, false color
-- **Focus Tools** – Focus peaking and tap-to-focus
+- **Focus Tools** – Focus peaking and tap-to-focus (Osmo Pocket and Sony)
 - **LUT Preview** – Your own .cube LUTs, with Log monitoring
 - **Exposure Control** – ISO, shutter, white balance
 
@@ -158,7 +158,7 @@ RigView는 작은 카메라 화면과 부족한 버튼의 한계를 덜어 줍�
 - **라이브 화면** – 실시간 무선 모니터링, 소니 카메라는 USB 선으로도
 - **원격 조작** – 녹화와 사진 촬영
 - **모니터링 도구** – 제브라, 히스토그램, 폴스컬러
-- **초점 도구** – 포커스 피킹, 터치 초점
+- **초점 도구** – 포커스 피킹, 터치 초점 (Osmo Pocket, 소니)
 - **LUT 미리보기** – 직접 가진 .cube LUT, Log 모니터링
 - **노출 조작** – ISO, 셔터, 화이트 밸런스
 
