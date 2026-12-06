@@ -9,6 +9,17 @@ DJI Osmo and Sony cameras, monitored and controlled from your Android device.
 
 ---
 
+## Why RigView?
+
+**Intuitive Usability**
+A clean, intuitive interface designed for effortless camera control.
+
+**Fast Connection & Switching**
+Connect to your camera quickly and switch between supported cameras with ease.
+
+**Broad Camera Compatibility**
+One app for multiple camera brands, with support for DJI Osmo and Sony cameras.
+
 ## Key Features
 
 - **Live View** – Real-time wireless monitoring
