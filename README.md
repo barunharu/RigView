@@ -31,6 +31,8 @@ Go beyond basic live view with professional monitoring features.
 - Exposure Range monitoring
 - Focus Peaking
 - Exposure Range display (marks where the picture is too dark or too bright)
+- Waveform, RGB parade and vectorscope, each on its own and movable
+- Spot meter (IRE), mono, aspect mask, desqueeze and zoom
 - Custom LUT preview with Log monitoring support
 - Frame overlay: a captured frame or your own image over the live view, to match a shot
 
@@ -51,6 +53,7 @@ One app for multiple camera systems.
 
 - DJI Osmo cameras
 - Sony cameras via Wi-Fi or USB cable (tested on the ZV-E10M2; other models are experimental)
+- Multiview: two cameras on one screen, split or picture-in-picture (one of them a Sony on USB)
 
 More camera models and manufacturers may be supported in the future.
 
@@ -69,7 +72,8 @@ Whether you're filming travel videos, working on a professional camera rig, or s
 
 - **Live View** – Real-time wireless monitoring, or over a USB cable for Sony cameras
 - **Remote Control** – Recording and photography
-- **Monitoring Tools** – Zebra, histogram, false color
+- **Monitoring Tools** – Zebra, histogram, false color, waveform, RGB parade, vectorscope
+- **Multiview** – Two cameras on one screen (one Sony on USB)
 - **Focus Tools** – Focus peaking and tap-to-focus (Osmo Pocket and Sony)
 - **LUT Preview** – Your own .cube LUTs, with Log monitoring
 - **Exposure Control** – ISO, shutter, white balance
@@ -130,6 +134,8 @@ RigView는 카메라 모니터링과 조작을 더 빠르고, 쉽고, 직관적�
 - 시네마 방식 노출 구간의 폴스컬러
 - 노출 범위 표시 (화면에서 너무 어둡거나 너무 밝은 곳을 표시)
 - 포커스 피킹
+- 웨이브폼, RGB 퍼레이드, 벡터스코프 (각각 켜고 끄고 옮기기)
+- 스폿 미터(IRE), 흑백, 비율 마스크, 디스퀴즈, 확대
 - Log 모니터링을 지원하는 사용자 LUT 미리보기
 - 프레임 오버레이: 캡처한 화면이나 내 이미지를 라이브 화면 위에 겹쳐 구도 맞추기
 
@@ -150,6 +156,7 @@ RigView는 카메라 모니터링과 조작을 더 빠르고, 쉽고, 직관적�
 
 - DJI Osmo 카메라
 - 소니 카메라, Wi-Fi 또는 USB 선으로 연결 (ZV-E10M2에서 확인, 다른 기종은 시험 지원)
+- 멀티뷰: 두 카메라를 한 화면에, 2분할 또는 작은 화면으로 (한 대는 소니 USB)
 
 앞으로 더 많은 카메라 기종과 제조사를 지원할 수 있습니다.
 
@@ -163,7 +170,8 @@ RigView는 작은 카메라 화면과 부족한 버튼의 한계를 덜어 줍�
 
 - **라이브 화면** – 실시간 무선 모니터링, 소니 카메라는 USB 선으로도
 - **원격 조작** – 녹화와 사진 촬영
-- **모니터링 도구** – 제브라, 히스토그램, 폴스컬러
+- **모니터링 도구** – 제브라, 히스토그램, 폴스컬러, 웨이브폼, RGB 퍼레이드, 벡터스코프
+- **멀티뷰** – 두 카메라를 한 화면에 (한 대는 소니 USB)
 - **초점 도구** – 포커스 피킹, 터치 초점 (Osmo Pocket, 소니)
 - **LUT 미리보기** – 직접 가진 .cube LUT, Log 모니터링
 - **노출 조작** – ISO, 셔터, 화이트 밸런스
