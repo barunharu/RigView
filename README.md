@@ -43,6 +43,7 @@ Turn your Android device into an extended control interface for your camera.
 - Exposure and shooting settings
 - Gimbal and zoom controls (supported cameras)
 - Customizable interface and button layouts
+- Sony: play and save the videos on the camera's card (proxy first, with sound)
 
 ### 04. Broad Camera Compatibility
 
@@ -141,6 +142,7 @@ RigView는 카메라 모니터링과 조작을 더 빠르고, 쉽고, 직관적�
 - 노출과 촬영 설정
 - 짐벌과 줌 조작 (지원 카메라)
 - 화면과 버튼 배치를 원하는 대로
+- 소니: 카메라 카드의 영상을 폰에서 재생하고 저장 (프록시 우선, 소리 포함)
 
 #### 04. 여러 카메라 지원
 
